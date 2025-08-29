@@ -1,0 +1,279 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+%----------PACKAGES----------
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+
+%----------PACKAGE CONFIGURATIONS----------
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\setlength{\footskip}{4.08003pt}
+\input{glyphtounicode}
+
+%----------COLORS----------
+\definecolor{darkblue}{RGB}{0, 0, 139}
+
+%----------LIST BULLET CUSTOMIZATION----------
+\renewcommand{\labelitemi}{$\bullet$}
+\renewcommand{\labelitemii}{$\bullet$}
+\renewcommand{\labelitemiii}{$\bullet$}
+\renewcommand{\labelitemiv}{$\bullet$}
+
+%----------FONT OPTIONS----------
+% Sans-serif options:
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% Serif options:
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+%----------PAGE LAYOUT AND FORMATTING----------
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.22in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.5in}
+
+% URL and text formatting
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%----------SECTION FORMATTING----------
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%----------PDF OPTIMIZATION----------
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+%----------CUSTOM COMMANDS----------
+
+% Resume heading list commands
+\newcommand{\resumeHeadingListStart}{%
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+\newcommand{\resumeHeadingListEnd}{\end{itemize}}
+
+% Resume section type for skills section
+% Renders a bolded type with consistent alignment using tabular
+\newcommand{\resumeSectionType}[3]{%
+  \item\begin{tabular*}{0.9\textwidth}[t]{
+    p{0.17\linewidth}p{0.02\linewidth}p{0.77\linewidth}
+  }
+    \textbf{#1} & #2 & #3
+  \end{tabular*}\vspace{-2pt}
+}
+
+% Basic resume item
+\newcommand{\resumeItem}[1]{%
+  \item\small{%
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% Classes list (unused - can be removed if not needed)
+\newcommand{\classesList}[4]{%
+  \item\small{%
+    {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+% Main resume subheading for experience/education
+\newcommand{\resumeSubheading}[4]{%
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Sub-subheading for additional roles
+\newcommand{\resumeSubSubheading}[2]{%
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Project heading format
+\newcommand{\resumeProjectHeading}[2]{%
+  \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Resume sub-item
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+% Second-level bullet point
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% List environment commands
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    {\Huge \scshape \textbf{Kaishav Basodiya}} \\ \vspace{5pt}
+    \small
+    \href{tel:+917610632240}{+91 7610632240} \quad
+    \href{mailto:kaishavbasodiya@gmail.com}{\color{darkblue}\underline{kaishavbasodiya@gmail.com}} \quad
+    \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{LinkedIn.com/kaishavbasodiya}} \quad
+    \href{https://github.com/Kaishav65?tab=stars}{\color{darkblue}\underline{github.com/Kaishav65}}
+    \vspace{2.5pt}
+\end{center}
+\vspace{-6.0mm}
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+\resumeSubHeadingListStart
+    \resumeSubheading
+        {Indian Institute of Information Technology (IIIT), Vadodara}{Dec 2020 -- May 2024}
+        {B.Tech in Computer Science and Engineering}{}
+\resumeSubHeadingListEnd
+\vspace{-5.0mm}
+
+%-----------EXPERIENCE-----------
+\section{\textbf{Experience}}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+    \resumeProjectHeading
+        {\textbf{Software Engineer} at \textbf{Ati Motors (Robotics)}}{Jun 2024 -- Present}
+    \resumeItemListStart
+        \resumeItem{\textbf{Frontend Project – Sanjaya Analytics and Monitoring Platform}}
+        \resumeItemListStart
+            \resumeItem{Built a comprehensive data-rich analytics application from scratch to visualize robots' trip data and performance metrics, improving data accessibility by 60\% for stakeholders.}
+            \resumeItem{Architected and executed a modern, fast, and maintainable \textbf{React.js} + \textbf{TypeScript} frontend with \textbf{Vite}, leveraging \textbf{Zustand} for efficient global state management, reducing page load times by 40\%.}
+            \resumeItem{Delivered a pixel-perfect, production-grade UI trusted by 1000+ active users, enabling real-time monitoring of robots' work insights and utilization through \textbf{REST APIs}, while maintaining 99.9\% uptime and managing a codebase with 30,000+ lines of code.}
+        \resumeItemListEnd
+        \vspace{5pt}
+        
+        \resumeItem{\textbf{Backend Project – ROC Issue Management System}}
+        \resumeItemListStart
+            \resumeItem{Developed the backend for \textbf{ROC}, a custom issue management platform using \textbf{Agile} methodology to replace third-party systems and streamline issue resolution, reducing resolution time by 35\% across internal teams.}
+            \resumeItem{Architected and established comprehensive user, role, and permission management with \textbf{REST API} endpoints, enabling secure, role-based access control for 500+ users throughout the application following \textbf{SDLC} best practices.}
+            \resumeItem{Built a smart automated system that auto-generates and escalates issues based on \textbf{SLA} deadlines, reducing manual intervention by 70\% and improving issue routing efficiency by 50\% for faster resolution.}
+            \resumeItem{Launched a scalable, production-grade backend with \textbf{microservices} architecture now serving 1000+ customers and employees, handling 10,000+ \textbf{API} requests daily with 99.8\% reliability.}
+        \resumeItemListEnd
+        \vspace{5pt}
+        
+        \resumeItem{\textbf{LLM-Powered Automated Reporting Workflow System}}
+        \resumeItemListStart
+            \resumeItem{Engineered an end-to-end intelligent reporting automation system using \textbf{n8n workflow orchestration}, \textbf{LLM agents with memory}, and \textbf{MCP tools} for SQL execution validation that converts natural language requirements into validated \textbf{SQL} queries with self-healing retry loops, eliminating manual query writing for 500+ users and achieving a 95\% query success rate.}
+            \resumeItem{Delivered measurable business impact by eliminating 65\% of manual query writing errors and ensuring 95\% on-time delivery of personalized reports through fully automated \textbf{PostgreSQL/MongoDB}-backed scheduling with \textbf{cron-based} triggers and multi-channel distribution via \textbf{email, webhooks, and chat integrations}.}
+        \resumeItemListEnd
+    \resumeItemListEnd
+    \vspace{-15pt}
+    \resumeProjectHeading
+        {\textbf{Software Engineer Intern} at \textbf{Ati Motors (Robotics)}}{Jan 2024 -- May 2024}
+    \resumeItemListStart
+        \resumeItem{Created a reusable \textbf{React} UI library with 25+ pre-built components, integrated \textbf{Jest} unit tests achieving 90\% code coverage, established \textbf{Storybook} documentation, and implemented \textbf{CI/CD} using \textbf{Git/GitHub} and \textbf{GitHub Actions} with automated unit testing, build, and release processes.}
+        \resumeItem{Architected and built a \textbf{Human-Machine Interface (HMI)} enabling real-time robot status monitoring and operations including mode changes and Sherpa restarts for 50+ concurrent users, applying \textbf{Modbus communication protocols} over \textbf{Ethernet} with 99.5\% data transmission accuracy.}
+    \resumeItemListEnd
+    \vspace{-15pt}
+
+    \resumeProjectHeading
+        {\textbf{Software Engineering Intern (Summer Intern)} at \textbf{Stealth, ArtSpot Technologies}}{May 2023 -- Jun 2023}
+    \resumeItemListStart
+        \resumeItem{Built a cross-platform \textbf{React Native} mobile app following \textbf{Agile} methodology, collaborating with a 4-member team and using \textbf{Git/GitHub}, reducing deployment time by 30\% and improving team collaboration efficiency.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-10pt}
+
+
+%-----------PROJECTS-----------
+% \section{\textbf{Projects}}
+% \vspace{-5pt}
+% \resumeSubHeadingListStart
+% \resumeProjectHeading
+% {\textbf{Online-Test-Conducting-System} \href{https://github.com/Kaishav65/Project-Travel-and-Tourism-Management-System}{\color{blue}\textbf{ [Github]}} {\color{blue}} \emph{[ Java, Swing GUI, MySQL ]}}{Jun 2024}
+% \resumeItemListStart
+% \resumeItem{Designed a full-stack Online Test Conducting System using React, Node.js, and MongoDB, enabling role-based access for admins, teachers, and students. Improved test management efficiency by \textbf{40\%} via responsive dashboards.}
+% \resumeItemListEnd
+% \vspace{-17pt}
+% \resumeProjectHeading
+% {\textbf{Filter candidate Profile} \href{https://github.com/KhushiramMeena/SearchAndFilter} {\color{blue}\textbf{[Github]}} \href{https://search-and-filter-profiles.vercel.app/}{\color{blue}\textbf{[Preview]}} \emph{ [ React, Next.js, Tailwind CSS ]}}{Feb 2024}
+% \resumeItemListStart
+% % \resumeItem{Tech Stack : {Python, Beautiful-Soup, OpenPyXL}}
+% \resumeItem{Designed a responsive \textbf{React} and \textbf{Next.js} web page with filtering to streamline candidate search across \textbf{3}+ parameters.}
+% \resumeItemListEnd
+% \vspace{-17pt}
+% \resumeProjectHeading
+% {\textbf{Job Search Portal} \href{https://github.com/KhushiramMeena/site-backend/}{\color{blue}\textbf{[Backend]}}\href{https://github.com/KhushiramMeena/askhire-frontend/}{\color{blue}\textbf{ [Frontend]}}\emph{ [ React, TypeScript, Python, FastAPI, PostgreSQL ]}}{}
+% \resumeItemListStart
+% % \resumeItem{Tech Stack : {Python, Beautiful-Soup, OpenPyXL}}
+% \resumeItem{Deployed a full-stack job portal with an admin-controlled dashboard, \textbf{3}+ job filters, and real-time auto-post integration with Telegram—enhancing user engagement by \textbf{40\%}. Enabled rich content rendering using Markdown format.}
+% \resumeItemListEnd
+% \vspace{-15pt}
+% \resumeSubHeadingListEnd
+% \vspace{-15pt}
+%-----------RELEVANT COURSEWORK-----------
+\section{\textbf{Relevant Coursework}}
+\vspace{0.2mm}
+\small{\begin{tabular*}{\textwidth}[t]{p{\textwidth}}
+    \hspace{-1.1mm}\textbf{Computer Science: }{Data Structures and Algorithms, Object-Oriented Programming, Database Management System (DBMS), SQL, Operating Systems, Computer Networks, Cryptography, Internet of Things}
+\end{tabular*}}
+\vspace{-10pt}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{\textbf{Technical Skills}}
+\begin{itemize}
+    \resumeSectionType{Languages}{:}{C, Python, Java, JavaScript, TypeScript, SQL}
+    \resumeSectionType{Frontend}{:}{React.js, TypeScript, Next.js, Node.js, Zustand, Material UI, REST APIs}
+    \resumeSectionType{Backend}{:}{FastAPI, Express.js, Microservices, WebSockets, Redis, GraphQL, API Development}
+    \resumeSectionType{Databases}{:}{MongoDB, PostgreSQL, MySQL}
+    \resumeSectionType{DevOps \& Tools}{:}{GitHub, VS Code, Eclipse IDE, Google Colab, Postman, CI/CD, Agile, SDLC}
+    \resumeSectionType{Soft Skills}{:}{Problem Solving, Team Collaboration, Leadership, Communication, Critical Thinking}
+\end{itemize}
+\vspace{-13pt}
+
+%-----------CODING PROFILES-----------
+\section{\textbf{Coding Profiles}}
+\vspace{0pt}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \item \href{https://leetcode.com/u/Keshav_code/}{\textbf{\color{blue}Leetcode}} \qquad \qquad \qquad
+    \href{https://www.geeksforgeeks.org/user/kaishavmehra123/}{\textbf{\color{blue}GeeksforGeeks}}
+\end{itemize}
+\vspace{-6pt}
+
+\end{document}
