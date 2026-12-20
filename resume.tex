@@ -2,6 +2,7 @@
 
 %----------PACKAGES----------
 \usepackage[T1]{fontenc}         % proper glyph encoding; enables text selection
+\usepackage{lmodern}             % vector Type 1 fonts: keeps fi/fl/ff ligatures and dashes ATS-readable
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage[usenames,dvipsnames]{color}
@@ -109,9 +110,9 @@
     \small Bengaluru, India \\ \vspace{3pt}
     \href{tel:+917610632240}{\color{darkblue}\underline{+91 7610632240}} \quad
     \href{mailto:kaishavbasodiya@gmail.com}{\color{darkblue}\underline{kaishavbasodiya@gmail.com}} \quad
-    \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{LinkedIn}} \quad
-    \href{https://github.com/Kaishav65}{\color{darkblue}\underline{GitHub}} \quad
-    \href{https://kaishav-basodiya-portfolio.vercel.app/}{\color{darkblue}\underline{Portfolio}}
+    \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{linkedin.com/in/kaishav-basodiya-8329b5208}} \\ \vspace{2pt}
+    \href{https://github.com/Kaishav65}{\color{darkblue}\underline{github.com/Kaishav65}} \quad
+    \href{https://kaishav-basodiya-portfolio.vercel.app/}{\color{darkblue}\underline{kaishav-basodiya-portfolio.vercel.app}}
     \vspace{2.5pt}
 \end{center}
 \vspace{-6.0mm}
@@ -124,17 +125,18 @@
 
 %-----------EXPERIENCE-----------
 \section{Experience}
-\vspace{-5pt}
+\vspace{-1pt}
 \resumeSubHeadingListStart
 
-    \resumeProjectHeading
-        {\textbf{Software Engineer} $|$ \textbf{Ati Motors (Robotics)} $\cdot$ Bengaluru, India}{Jun 2024 -- Present}
+    \resumeSubheading
+        {Ati Motors (Robotics)}{Jun 2024 -- Present}
+        {Software Engineer}{Bengaluru, India}
     \resumeItemListStart
         \resumeSubProject{Frontend Project -- Sanjaya Analytics and Monitoring Platform}
         \resumeItemListStart
-            \resumeItem{Developed a comprehensive data-rich analytics application from scratch to visualize robots' trip data and performance metrics, improving data accessibility by 60\% for stakeholders.}
-            \resumeItem{Designed and executed a modern, fast, and maintainable \textbf{React.js} + \textbf{TypeScript} frontend with \textbf{Vite}, leveraging \textbf{Zustand} for efficient global state management, reducing page load times by 40\%.}
-            \resumeItem{Crafted a pixel-perfect, production-grade UI trusted by 1000+ active users, enabling real-time monitoring of robots' work insights and utilization through \textbf{REST APIs}, while maintaining 99.9\% uptime.}
+            \resumeItem{Built an analytics application from scratch to visualize robot trip data and performance metrics, improving data accessibility by 60\% for stakeholders.}
+            \resumeItem{Architected the \textbf{React.js} + \textbf{TypeScript} frontend with \textbf{Vite} and \textbf{Zustand} for global state management, reducing page load times by 40\%.}
+            \resumeItem{Delivered a production UI used by 1000+ active users for real-time monitoring of robot utilization and work insights via \textbf{REST APIs}, maintaining 99.9\% uptime.}
         \resumeItemListEnd
         \vspace{5pt}
 
@@ -152,20 +154,22 @@
             \resumeItem{Eliminated 65\% of manual query errors and ensured 95\% on-time report delivery through \textbf{PostgreSQL/MongoDB}-backed scheduling with \textbf{cron} triggers and multi-channel distribution via \textbf{email, webhooks, and chat integrations}.}
         \resumeItemListEnd
     \resumeItemListEnd
-    \vspace{-11pt}
+    \vspace{2pt}
 
-    \resumeProjectHeading
-        {\textbf{Frontend Engineer Intern} $|$ \textbf{Ati Motors (Robotics)} $\cdot$ Bengaluru, India}{Jan 2024 -- May 2024}
+    \resumeSubheading
+        {Ati Motors (Robotics)}{Jan 2024 -- May 2024}
+        {Frontend Engineer Intern}{Bengaluru, India}
     \resumeItemListStart
         \resumeItem{Created a reusable \textbf{React} UI library with 25+ pre-built components, integrated \textbf{Jest} unit tests achieving 90\% code coverage, established \textbf{Storybook} documentation, and implemented \textbf{CI/CD} using \textbf{Git/GitHub} and \textbf{GitHub Actions} with systematized unit testing, build, and release processes.}
         \resumeItem{Developed a \textbf{Human-Machine Interface (HMI)} frontend application using \textbf{React.js}, \textbf{TypeScript}, and \textbf{Zustand} for global state management, integrating \textbf{WebSocket} connections to stream real-time backend data and enable live robot operation monitoring and control.}
     \resumeItemListEnd
-    \vspace{-15pt}
+    \vspace{2pt}
 
-    \resumeProjectHeading
-        {\textbf{Software Engineering Intern} $|$ \textbf{Stealth, ArtSpot Technologies} $\cdot$ Remote}{May 2023 -- Jun 2023}
+    \resumeSubheading
+        {ArtSpot Technologies (Stealth)}{May 2023 -- Jun 2023}
+        {Software Engineering Intern}{Remote}
     \resumeItemListStart
-        \resumeItem{Launched a cross-platform \textbf{React Native} mobile app following \textbf{Agile} methodology, collaborating with a 4-member team and using \textbf{Git/GitHub}, reducing deployment time by 30\% and improving team collaboration efficiency.}
+        \resumeItem{Launched a cross-platform \textbf{React Native} mobile app following \textbf{Agile} methodology, collaborating with a 4-member team and using \textbf{Git/GitHub}, reducing deployment time by 30\%.}
     \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -176,23 +180,15 @@
 \resumeSubHeadingListStart
     \resumeSubheading
         {Indian Institute of Information Technology (IIIT)}{Dec 2020 -- May 2024}
-        {B.Tech in Computer Science and Engineering}{GPA: 8.47/10.0}
+        {Bachelor of Technology (B.Tech) in Computer Science and Engineering}{GPA: 8.47/10.0}
 \resumeSubHeadingListEnd
-\vspace{-5.0mm}
-
-%-----------COURSEWORK-----------
-\section{Coursework}
-\vspace{0.2mm}
-\small{\begin{tabular*}{\textwidth}[t]{p{\textwidth}}
-    \hspace{-1.1mm}\textbf{Computer Science: }{Data Structures and Algorithms, Artificial Intelligence, Machine Learning, Object-Oriented Programming, Database Management System (DBMS), SQL, Operating Systems, Computer Networks, Cryptography, Internet of Things}
-\end{tabular*}}
-\vspace{-10pt}
+\vspace{-3.0mm}
 
 %-----------TECHNICAL SKILLS-----------
 \section{Technical Skills}
 \resumeSubHeadingListStart
     \resumeSkillRow{Languages}{C, Python, Java, JavaScript, TypeScript, SQL}
-    \resumeSkillRow{Frontend}{React.js, TypeScript, Next.js, Zustand, Material UI}
+    \resumeSkillRow{Frontend}{React.js, Next.js, React Native, Vite, Zustand, Material UI, Storybook, Jest}
     \resumeSkillRow{Backend}{Node.js, FastAPI, Express.js, Microservices, WebSockets, Redis, GraphQL, REST APIs}
     \resumeSkillRow{Databases}{MongoDB, PostgreSQL, MySQL}
     \resumeSkillRow{AI / Automation}{LLM Agents, Generative AI, n8n Workflow Automation, Prompt Engineering, MCP APIs}
