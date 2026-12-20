@@ -9,3 +9,6 @@
 
 # Scratch copies of the resume (not tracked)
 resume copy*
+
+# Local editor settings
+.vscode/
