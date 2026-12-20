@@ -1,7 +1,7 @@
 \documentclass[letterpaper,11pt]{article}
 
 %----------PACKAGES----------
-\usepackage[T1]{fontenc}         % proper glyph encoding; enables text selection
+\usepackage[T1]{fontenc}         % proper glyph encoding; enables bold small-caps and text selection
 \usepackage[empty]{fullpage}
 \usepackage{titlesec}
 \usepackage[usenames,dvipsnames]{color}
@@ -12,6 +12,7 @@
 
 
 %----------PDF METADATA----------
+% Embedded in the PDF for ATS parsers and screen readers
 \hypersetup{
   pdftitle={Kaishav Basodiya -- Resume},
   pdfauthor={Kaishav Basodiya},
@@ -33,7 +34,7 @@
 
 %----------PAGE LAYOUT----------
 \pagestyle{fancy}
-\fancyhf{}
+\fancyhf{}                       % clears header and footer
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
@@ -41,24 +42,27 @@
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1.22in}
 \addtolength{\topmargin}{-0.7in}
-\addtolength{\textheight}{1.7in}
+\addtolength{\textheight}{1.5in}
 
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
-\emergencystretch=1em
+\emergencystretch=1em            % prevents overfull hbox in long bullet points
 
 %----------SECTION FORMATTING----------
-% \MakeUppercase instead of \scshape so headings extract correctly by ATS parsers
 \titleformat{\section}{
-  \vspace{-4pt}\raggedright\large\bfseries
-}{}{0em}{\MakeUppercase}[\color{black}\titlerule \vspace{-7pt}]
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
 
 %----------CUSTOM COMMANDS----------
 
-% Skill row: bold label + colon + content (ATS-safe, no tabular)
-\newcommand{\resumeSkillRow}[2]{%
-  \item\small{\textbf{#1:} #2\vspace{-2pt}}%
+% Three-column row: bold label | separator | content (used in Technical Skills)
+\newcommand{\resumeSectionType}[3]{%
+  \item\begin{tabular*}{0.9\textwidth}[t]{
+    p{0.17\linewidth}p{0.02\linewidth}p{0.77\linewidth}
+  }
+    \textbf{#1} & #2 & #3
+  \end{tabular*}\vspace{-2pt}
 }
 
 % Single bullet point with tight vertical spacing
@@ -80,7 +84,7 @@
     \end{tabular*}\vspace{-7pt}
 }
 
-% One-row entry: {Title / Company}{Date}
+% One-row entry: {Title / Tech stack}{Date} (used for experience and project headings)
 \newcommand{\resumeProjectHeading}[2]{%
   \item
     \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
@@ -105,30 +109,24 @@
 
 %----------HEADER----------
 \begin{center}
-    {\Huge \textbf{Kaishav Basodiya}} \\ \vspace{3pt}
+    {\Huge \scshape \textbf{Kaishav Basodiya}} \\ \vspace{3pt}
     \small Bengaluru, India \\ \vspace{3pt}
     \href{tel:+917610632240}{\color{darkblue}\underline{+91 7610632240}} \quad
     \href{mailto:kaishavbasodiya@gmail.com}{\color{darkblue}\underline{kaishavbasodiya@gmail.com}} \quad
-    \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{LinkedIn}} \quad
-    \href{https://github.com/Kaishav65}{\color{darkblue}\underline{GitHub}} \quad
-    \href{https://kaishav-basodiya-portfolio.vercel.app/}{\color{darkblue}\underline{Portfolio}}
+    \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{linkedin.com/in/kaishav-basodiya}} \quad
+    \href{https://github.com/Kaishav65?tab=stars}{\color{darkblue}\underline{github.com/Kaishav65}} \quad
+    \href{https://leetcode.com/u/Keshav_code/}{\color{darkblue}\underline{Leetcode}}
     \vspace{2.5pt}
 \end{center}
 \vspace{-6.0mm}
 
-%-----------SUMMARY-----------
-\section{Summary}
-\vspace{2pt}
-\small{Full-Stack Software Engineer with 2+ years building production-grade analytics platforms, backend APIs, and LLM-powered automation in the robotics domain. Skilled in React.js, TypeScript, Python, FastAPI, PostgreSQL, and Redis; delivered end-to-end systems serving 1000+ active users.}
-\vspace{-8pt}
-
 %-----------EXPERIENCE-----------
-\section{Experience}
+\section{\textbf{Experience}}
 \vspace{-5pt}
 \resumeSubHeadingListStart
 
     \resumeProjectHeading
-        {\textbf{Software Engineer} $|$ \textbf{Ati Motors (Robotics)} $\cdot$ Bengaluru, India}{Jun 2024 -- Present}
+        {\textbf{Software Engineer} at \textbf{Ati Motors (Robotics)}}{Jun 2024 -- Present}
     \resumeItemListStart
         \resumeSubProject{Frontend Project -- Sanjaya Analytics and Monitoring Platform}
         \resumeItemListStart
@@ -148,14 +146,14 @@
 
         \resumeSubProject{LLM-Powered Automated Reporting Workflow System}
         \resumeItemListStart
-            \resumeItem{Engineered an intelligent reporting automation system using \textbf{n8n} (workflow automation) and \textbf{LLM agents} (generative AI) with memory and \textbf{MCP} tool-use APIs, converting natural language requirements into validated \textbf{SQL} queries with self-healing retry loops --- eliminating manual query writing for 100+ users with a 95\% success rate.}
-            \resumeItem{Eliminated 65\% of manual query errors and ensured 95\% on-time report delivery through \textbf{PostgreSQL/MongoDB}-backed scheduling with \textbf{cron} triggers and multi-channel distribution via \textbf{email, webhooks, and chat integrations}.}
+            \resumeItem{Engineered an end-to-end intelligent reporting automation system using \textbf{n8n workflow orchestration}, \textbf{LLM agents with memory}, and \textbf{MCP tools} for SQL execution validation that converts natural language requirements into validated \textbf{SQL} queries with self-healing retry loops, eliminating manual query writing for 100+ users and achieving a 95\% query success rate.}
+            \resumeItem{Achieved measurable business impact by eliminating 65\% of manual query writing errors and ensuring 95\% on-time delivery of personalized reports through fully streamlined \textbf{PostgreSQL/MongoDB}-backed scheduling with \textbf{cron-based} triggers and multi-channel distribution via \textbf{email, webhooks, and chat integrations}.}
         \resumeItemListEnd
     \resumeItemListEnd
     \vspace{-15pt}
 
     \resumeProjectHeading
-        {\textbf{Frontend Engineer Intern} $|$ \textbf{Ati Motors (Robotics)} $\cdot$ Bengaluru, India}{Jan 2024 -- May 2024}
+        {\textbf{Frontend Engineer Intern} at \textbf{Ati Motors (Robotics)}}{Jan 2024 -- May 2024}
     \resumeItemListStart
         \resumeItem{Created a reusable \textbf{React} UI library with 25+ pre-built components, integrated \textbf{Jest} unit tests achieving 90\% code coverage, established \textbf{Storybook} documentation, and implemented \textbf{CI/CD} using \textbf{Git/GitHub} and \textbf{GitHub Actions} with systematized unit testing, build, and release processes.}
         \resumeItem{Developed a \textbf{Human-Machine Interface (HMI)} frontend application using \textbf{React.js}, \textbf{TypeScript}, and \textbf{Zustand} for global state management, integrating \textbf{WebSocket} connections to stream real-time backend data and enable live robot operation monitoring and control.}
@@ -163,7 +161,7 @@
     \vspace{-15pt}
 
     \resumeProjectHeading
-        {\textbf{Software Engineering Intern} $|$ \textbf{Stealth, ArtSpot Technologies} $\cdot$ Remote}{May 2023 -- Jun 2023}
+        {\textbf{Software Engineering Intern} at \textbf{Stealth, ArtSpot Technologies}}{May 2023 -- Jun 2023}
     \resumeItemListStart
         \resumeItem{Launched a cross-platform \textbf{React Native} mobile app following \textbf{Agile} methodology, collaborating with a 4-member team and using \textbf{Git/GitHub}, reducing deployment time by 30\% and improving team collaboration efficiency.}
     \resumeItemListEnd
@@ -172,31 +170,30 @@
 \vspace{-10pt}
 
 %-----------EDUCATION-----------
-\section{Education}
+\section{\textbf{Education}}
 \resumeSubHeadingListStart
     \resumeSubheading
         {Indian Institute of Information Technology (IIIT)}{Dec 2020 -- May 2024}
-        {B.Tech in Computer Science and Engineering}{GPA: 8.47/10.0}
+        {B.Tech in Computer Science and Engineering}{CGPA: 8.47/10}
 \resumeSubHeadingListEnd
 \vspace{-5.0mm}
 
-%-----------COURSEWORK-----------
-\section{Coursework}
+%-----------RELEVANT COURSEWORK-----------
+\section{\textbf{Relevant Coursework}}
 \vspace{0.2mm}
 \small{\begin{tabular*}{\textwidth}[t]{p{\textwidth}}
-    \hspace{-1.1mm}\textbf{Computer Science: }{Data Structures and Algorithms, Artificial Intelligence, Machine Learning, Object-Oriented Programming, Database Management System (DBMS), SQL, Operating Systems, Computer Networks, Cryptography, Internet of Things}
+    \hspace{-1.1mm}\textbf{Computer Science: }{Data Structures and Algorithms,Artificial Intelligence, Machine Learning, Object-Oriented Programming, Database Management System (DBMS), SQL, Operating Systems, Computer Networks, Cryptography, Internet of Things}
 \end{tabular*}}
 \vspace{-10pt}
 
 %-----------TECHNICAL SKILLS-----------
-\section{Technical Skills}
+\section{\textbf{Technical Skills}}
 \resumeSubHeadingListStart
-    \resumeSkillRow{Languages}{C, Python, Java, JavaScript, TypeScript, SQL}
-    \resumeSkillRow{Frontend}{React.js, TypeScript, Next.js, Zustand, Material UI}
-    \resumeSkillRow{Backend}{Node.js, FastAPI, Express.js, Microservices, WebSockets, Redis, GraphQL, REST APIs}
-    \resumeSkillRow{Databases}{MongoDB, PostgreSQL, MySQL}
-    \resumeSkillRow{AI / Automation}{LLM Agents, Generative AI, n8n Workflow Automation, Prompt Engineering, MCP APIs}
-    \resumeSkillRow{DevOps \& Tools}{GitHub, Docker, Linux, Postman, Jira, CI/CD, Agile, SDLC, GitHub Actions}
+    \resumeSectionType{Languages}{:}{C, Python, Java, JavaScript, TypeScript, SQL}
+    \resumeSectionType{Frontend}{:}{React.js, TypeScript, Next.js, Node.js, Zustand, Material UI, REST APIs}
+    \resumeSectionType{Backend}{:}{FastAPI, Express.js, Microservices, WebSockets, Redis, GraphQL, API Development}
+    \resumeSectionType{Databases}{:}{MongoDB, PostgreSQL, MySQL}
+    \resumeSectionType{DevOps \& Tools}{:}{GitHub, VS Code, Docker, Linux, n8n, Jira, Postman, CI/CD, Agile, SDLC}
 \resumeSubHeadingListEnd
 \vspace{-13pt}
 
