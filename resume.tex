@@ -107,7 +107,9 @@
 %----------HEADER----------
 \begin{center}
     {\Huge \textbf{Kaishav Basodiya}} \\ \vspace{3pt}
-    \small Bengaluru, India \\ \vspace{3pt}
+    % TODO: re-enable if location is needed later
+    % \small Bengaluru, India \\ \vspace{3pt}
+    \small
     \href{tel:+917610632240}{\color{darkblue}\underline{+91 7610632240}} \quad
     \href{mailto:kaishavbasodiya@gmail.com}{\color{darkblue}\underline{kaishavbasodiya@gmail.com}} \quad
     \href{https://www.linkedin.com/in/kaishav-basodiya-8329b5208/}{\color{darkblue}\underline{linkedin.com/in/kaishav-basodiya-8329b5208}} \\ \vspace{2pt}
@@ -132,10 +134,10 @@
         {Ati Robotics}{Jun 2024 -- Present}
         {Software Engineer}{Bengaluru, India}
     \resumeItemListStart
-        \resumeSubProject{Frontend Project -- Sanjaya Analytics and Monitoring Platform}
+        \resumeSubProject{Frontend Project -- Sanjaya Analytics and Monitoring Dashboard}
         \resumeItemListStart
-            \resumeItem{Built a multi-tenant robot fleet dashboard with \textbf{role-based access control (RBAC)}: admin, supervisor, and operator roles manage clients and users across sites; clients see only their own robots, errors, and utilization.}
-            \resumeItem{Developed a trips grid with search and filters by status (succeeded, cancelled, failed), trip ID, booking ID, robot, and date range, cutting time to get a trip report from \textbf{\textasciitilde1 day to minutes}.}
+            \resumeItem{Built \textbf{role-based access control (RBAC)} in \textbf{React.js} and \textbf{TypeScript}: extracted user roles from \textbf{JWT} into \textbf{Zustand}, then enforced access with private routes and role-based component rendering.}
+            \resumeItem{Engineered data grids in \textbf{React.js} with \textbf{pagination}, \textbf{sorting}, \textbf{debounced search}, and \textbf{composable filters} across status, trip ID, booking ID, robot, and date range, cutting trip report time from \textbf{\textasciitilde1 day to minutes}.}
             \resumeItem{Created a live monitoring page using \textbf{WebSockets} to show real-time robot positions on the site map with status (en route, waiting, error, stopped); visualized metrics in charts and tables, first with \textbf{Grafana} and later \textbf{Chart.js}.}
             \resumeItem{Architected the \textbf{React.js} + \textbf{TypeScript} frontend with \textbf{Vite} and \textbf{Zustand}, reducing page load times by 40\%; serves 1000+ active users with \textbf{zero critical production bugs in 12 months}.}
         \resumeItemListEnd
